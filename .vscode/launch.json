@@ -1,0 +1,16 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Next.js Debug",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "env": {
+        "PATH": "C:\\Users\\robbie.jacinto\\AppData\\Roaming\\nvm\\v22.12.0;${env:PATH}"
+      }
+    }
+  ]
+}
